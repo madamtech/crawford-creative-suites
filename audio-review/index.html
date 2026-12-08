@@ -1,0 +1,1361 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Voice Review</title>
+<style>
+:root{--bg:#141012;--card:#1f191c;--ink:#f3e9e2;--muted:#b9aaa1;--accent:#d99b84;--line:#3a2f33}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Georgia,serif}
+header{position:sticky;top:0;z-index:2;background:rgba(20,16,18,.96);border-bottom:1px solid var(--line);padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}
+h1{margin:0;font-size:1.25rem;letter-spacing:.04em}header p{margin:0;color:var(--muted);font-size:.85rem}
+header button{background:var(--accent);color:#1b1012;border:0;border-radius:4px;padding:8px 14px;font:600 .85rem Georgia,serif;cursor:pointer}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 48px}
+h2{font-size:1.05rem;margin:28px 0 10px;color:var(--accent)}h2 small{color:var(--muted);font-weight:400;font-size:.8rem;margin-left:6px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px;display:grid;grid-template-columns:1.3fr 1.6fr auto;gap:12px;align-items:center}
+.clip.keep{border-color:#7fa58a}.clip.new{border-color:var(--accent)}
+.line code{font-size:.75rem;color:var(--muted)}.line p{margin:.2em 0 0}.approved{color:#e8c48a;font-size:.85rem}
+.players{display:grid;gap:6px}.players label{display:grid;gap:2px;font-size:.75rem;color:var(--muted)}audio{width:100%;height:34px}.none{color:var(--muted)}
+.pick{display:flex;flex-direction:column;gap:6px}.pick button{background:none;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:6px 10px;font:inherit;font-size:.8rem;cursor:pointer;white-space:nowrap}
+.clip.keep [data-v=keep]{background:#7fa58a;color:#101;border-color:#7fa58a}.clip.new [data-v=new]{background:var(--accent);color:#101;border-color:var(--accent)}
+@media (max-width:760px){.clip{grid-template-columns:1fr}.pick{flex-direction:row}}
+</style></head><body>
+<header><div><h1>Voice Review</h1><p>133 new takes. Play both, pick one per line, then copy your choices and paste them to Claude. Nothing on the site changes until you do.</p></div>
+<button type="button" id="copy">Copy my choices</button></header>
+<main><section><h2>Lobby concierge (Veda Sky) <small>14 clips · new takes recorded 2026-11-28</small></h2><ol><li class="clip" data-key="faq-contact">
+  <div class="line"><code>faq-contact</code><p>Choose a suite and send a request; it goes straight to that business. You can also email Madam Allure at madamallure@gmail.com, Allure Fusions at allurefusionsfirm@gmail.com, or AI AuthoriTech at ai.authoritech@gmail.com.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-contact.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-contact.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-contact">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-direct">
+  <div class="line"><code>faq-direct</code><p>Each business handles that with you directly, so their receptionist can help. Madam Allure on Floor 2 offers beauty, fragrance, and gifts; Allure Fusions on Floor 3 offers 3D printing and laser printing; and AI AuthoriTech on Floor 4 offers AI strategy and automation. Choose a suite on the board, and I will send you up.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-direct.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-direct.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-direct">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-hello">
+  <div class="line"><code>faq-hello</code><p>Hello, and welcome! Ask me about any of our three suites, or tell me what you are looking for.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-hello.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-hello.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-hello">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-hours">
+  <div class="line"><code>faq-hours</code><p>The building is open online any time. Send a request whenever you like, and Tanika will reply by email.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-hours.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-hours.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-hours">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-myorder">
+  <div class="line"><code>faq-myorder</code><p>You can follow every order and project in My Orders. Tap Log In at the top of the page, and we will email you a secure sign-in link. No password needed.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-myorder.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-myorder.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-myorder">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-owner">
+  <div class="line"><code>faq-owner</code><p>All three suites are run by Tanika Crawford: a licensed cosmetologist and makeup artist, a creative designer, and an AI consultant.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-owner.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-owner.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-owner">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-prices">
+  <div class="line"><code>faq-prices</code><p>Each business has its own price list inside its suite. Tell me what you are interested in, like fragrance, a lithophane lamp, or an AI audit, and I will point you to the right one.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-prices.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-prices.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-prices">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="faq-visit">
+  <div class="line"><code>faq-visit</code><p>Crawford Creative Suites is an online building, so there is no storefront to visit. You are welcome to explore all three suites right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/faq-visit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/faq-visit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for faq-visit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="greeting">
+  <div class="line"><code>greeting</code><p>Welcome to Crawford Creative Suites. How may I direct you?</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/greeting.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/greeting.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for greeting">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="lobby-send-tail">
+  <div class="line"><code>lobby-send-tail</code><p>Tap below, and their receptionist will answer your question when you arrive.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/lobby-send-tail.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/lobby-send-tail.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for lobby-send-tail">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="reply-217">
+  <div class="line"><code>reply-217</code><p>Madam Allure is the perfect destination for beauty, fragrance, self-care, memorial creations, and personalized gifts. You'll find it in Suite 217 on Floor 2.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/reply-217.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/reply-217.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for reply-217">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="reply-305">
+  <div class="line"><code>reply-305</code><p>Allure Fusions is the perfect destination. It is where bold design and beauty fuse. You'll find it in Suite 305 on Floor 3.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/reply-305.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/reply-305.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for reply-305">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="reply-412">
+  <div class="line"><code>reply-412</code><p>AI AuthoriTech is the right destination for AI strategy, automation, custom agents, and digital transformation. You'll find it in Suite 412 on Floor 4.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/reply-412.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/reply-412.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for reply-412">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="reply-unknown">
+  <div class="line"><code>reply-unknown</code><p>I couldn’t quite place that. Try the directory, or tell me what kind of business you need.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/reply-unknown.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="lobby/reply-unknown.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for reply-unknown">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li></ol></section>
+<section><h2>Elevator (Blake Harlow) <small>4 clips · new takes recorded 2026-11-28</small></h2><ol><li class="clip" data-key="floor-1">
+  <div class="line"><code>floor-1</code><p>Floor one. Main Lobby.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/floor-1.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="elevator/floor-1.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for floor-1">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="floor-2">
+  <div class="line"><code>floor-2</code><p>Floor two. Madam Allure.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/floor-2.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="elevator/floor-2.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for floor-2">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="floor-3">
+  <div class="line"><code>floor-3</code><p>Floor three. Allure Fusions.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/floor-3.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="elevator/floor-3.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for floor-3">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="floor-4">
+  <div class="line"><code>floor-4</code><p>Floor four. AI AuthoriTech.</p><p class="approved">You approved the current clip (Blake Harlow, Nov 27).</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/floor-4.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="elevator/floor-4.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for floor-4">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li></ol></section>
+<section><h2>Madam Allure receptionist (Kai) <small>42 clips · new takes recorded 2026-11-28</small></h2><ol><li class="clip" data-key="lounge-powder">
+  <div class="line"><code>lounge-powder</code><p>Welcome to the Powder Room, a quiet place to explore beauty rituals, fragrance, and self-care.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/lounge-powder.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/lounge-powder.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for lounge-powder">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-bath">
+  <div class="line"><code>r217-bath</code><p>For the bath there are bath truffles, bath tea, bath salt, body scrubs, and foaming bath butter.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-bath.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-bath.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-bath">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-beard">
+  <div class="line"><code>r217-beard</code><p>For beards there is beard oil and beard balm, made with natural butters and oils. The Powder Room on Floor 2 has a five-minute beard routine.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-beard.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-beard.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-beard">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-body-oil">
+  <div class="line"><code>r217-body-oil</code><p>Dry body oils are lightweight, absorb quickly, and pair beautifully with your fragrance.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-body-oil.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-body-oil.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-body-oil">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-consult">
+  <div class="line"><code>r217-consult</code><p>Your first 30-minute discovery consultation is free. After that, consultations are scheduled and paid in advance, and they are credited toward an ongoing engagement.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-consult.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-consult.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-consult">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-contact">
+  <div class="line"><code>r217-contact</code><p>Send a request here, or email Madam Allure at madamallure@gmail.com.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-contact.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-contact.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-contact">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-custom-gift">
+  <div class="line"><code>r217-custom-gift</code><p>Yes, Madam Allure makes custom and personalized gifts. Tap Request a custom gift in the catalog, and you will get a quote after review.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-custom-gift.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-custom-gift.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-custom-gift">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-deposit">
+  <div class="line"><code>r217-deposit</code><p>Shop products are paid at checkout. Custom and memorial pieces are quoted first: $35 or less is paid in full, and larger orders start with a 60 percent deposit.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-deposit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-deposit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-deposit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-face">
+  <div class="line"><code>r217-face</code><p>Madam Allure makes facial serums for daily skin care, including a hydrating facial serum, in several sizes.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-face.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-face.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-face">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-fragrance-price">
+  <div class="line"><code>r217-fragrance-price</code><p>Enticed by Madam Allure roll-on fragrance oils come in a moisturizing coconut-oil base with no alcohol. Current prices are on the Madam Allure price list.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-fragrance-price.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-fragrance-price.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-fragrance-price">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-fragrance">
+  <div class="line"><code>r217-fragrance</code><p>Enticed by Madam Allure has roll-on fragrance oils for women, men, and unisex, plus matching dry body oils.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-fragrance.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-fragrance.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-fragrance">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-gift-sets">
+  <div class="line"><code>r217-gift-sets</code><p>Gift sets include the Bridal Celebration Set, the Corporate Wellness Box, the Gentleman’s Set, and the Welcome Home Set. Custom gifts are welcome too.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-gift-sets.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-gift-sets.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-gift-sets">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-hair-oil">
+  <div class="line"><code>r217-hair-oil</code><p>Hair Growth Oil is a botanical blend of herbs and natural oils, made for scalp and hair care. It comes in several sizes.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-hair-oil.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-hair-oil.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-hair-oil">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-hair">
+  <div class="line"><code>r217-hair</code><p>For hair, Madam Allure makes a botanical hair oil, an African black soap shampoo bar, and whipped shea butter for skin and hair.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-hair.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-hair.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-hair">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-hello">
+  <div class="line"><code>r217-hello</code><p>Hello, and welcome! Ask me about any of our three suites, or tell me what you are looking for.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-hello.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-hello.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-hello">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-home-scent">
+  <div class="line"><code>r217-home-scent</code><p>For the home there is room and linen spray and aroma beads, made in your choice of fragrance.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-home-scent.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-home-scent.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-home-scent">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-hours">
+  <div class="line"><code>r217-hours</code><p>The building is open online any time. Send a request whenever you like, and Tanika will reply by email.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-hours.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-hours.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-hours">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-how-buy">
+  <div class="line"><code>r217-how-buy</code><p>Open Browse products and pricing, then tap a product to buy it on the Madam Allure shop. Payment is handled there securely.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-how-buy.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-how-buy.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-how-buy">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-ingredients">
+  <div class="line"><code>r217-ingredients</code><p>Madam Allure products are built on herbs chosen for hair and skin, natural oils, infused essential oils, and natural raw butters.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-ingredients.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-ingredients.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-ingredients">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-makeup">
+  <div class="line"><code>r217-makeup</code><p>Tanika is a licensed cosmetologist and makeup artist. To ask about makeup or styling for an event, send a request to Madam Allure.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-makeup.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-makeup.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-makeup">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-memorial-order">
+  <div class="line"><code>r217-memorial-order</code><p>Tap Request a memorial piece in the catalog and share the names, dates, and colors. You will get a quote after review.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-memorial-order.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-memorial-order.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-memorial-order">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-memorial">
+  <div class="line"><code>r217-memorial</code><p>Madam Allure creates memorial keepsakes: ribbons, plaques, fans, fan whiteboards, and towels. Allure Fusions can also make a memorial lithophane lamp from a favorite picture.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-memorial.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-memorial.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-memorial">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-myorder">
+  <div class="line"><code>r217-myorder</code><p>You can follow every order and project in My Orders. Tap Log In at the top of the page, and we will email you a secure sign-in link. No password needed.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-myorder.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-myorder.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-myorder">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-nudge-1">
+  <div class="line"><code>r217-nudge-1</code><p>Every size and price is on the Madam Allure price list. When you are ready, send a request, and Tanika will make yours fresh to order.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-nudge-1.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-nudge-1.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-nudge-1">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-nudge-2">
+  <div class="line"><code>r217-nudge-2</code><p>Thinking of someone special? Any of these can become a gift. The price list has the details; just mention the gift in your request.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-nudge-2.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-nudge-2.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-nudge-2">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-nudge-3">
+  <div class="line"><code>r217-nudge-3</code><p>Would you like to try it? Check the Madam Allure price list, then send a request to get your order started.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-nudge-3.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-nudge-3.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-nudge-3">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-owner">
+  <div class="line"><code>r217-owner</code><p>All three suites are run by Tanika Crawford: a licensed cosmetologist and makeup artist, a creative designer, and an AI consultant.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-owner.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-owner.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-owner">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-prices">
+  <div class="line"><code>r217-prices</code><p>Each business has its own price list inside its suite. Tell me what you are interested in, like fragrance, a lithophane lamp, or an AI audit, and I will point you to the right one.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-prices.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-prices.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-prices">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-returns">
+  <div class="line"><code>r217-returns</code><p>For returns, changes, or a problem with an order, send a request to the suite you ordered from, and Tanika will help you directly.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-returns.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-returns.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-returns">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-sensitive">
+  <div class="line"><code>r217-sensitive</code><p>Every product lists its ingredients so you can check them first. Patch-test anything new, and talk with your doctor about allergies or medical concerns.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-sensitive.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-sensitive.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-sensitive">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-shea">
+  <div class="line"><code>r217-shea</code><p>Whipped shea butter is a rich, fluffy moisturizer for both skin and hair, made in several sizes.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-shea.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-shea.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-shea">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-shipping">
+  <div class="line"><code>r217-shipping</code><p>Yes, we ship. Shipping is added to your final invoice, and local pickup is not offered.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-shipping.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-shipping.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-shipping">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-skin">
+  <div class="line"><code>r217-skin</code><p>For dry skin, try whipped shea butter, a dry body oil, or a facial serum. The Powder Room on Floor 2 has easy at-home rituals.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-skin.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-skin.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-skin">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-soap">
+  <div class="line"><code>r217-soap</code><p>Handmade soaps include turmeric, turmeric with ginger or kaolin clay, Yoni Rose, and African black soap.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-soap.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-soap.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-soap">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-timing">
+  <div class="line"><code>r217-timing</code><p>Everything is made to order, so timing depends on the project. You will get a timeline when your request is reviewed, and work begins once the payment or deposit is received.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-timing.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-timing.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-timing">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-to-305">
+  <div class="line"><code>r217-to-305</code><p>Allure Fusions handles that, in Suite 305 on Floor 3. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-to-305.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-to-305.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-to-305">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-to-412">
+  <div class="line"><code>r217-to-412</code><p>Our AI strategy and automation suite handles that, in Suite 412 on Floor 4. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-to-412.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-to-412.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-to-412">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-unknown">
+  <div class="line"><code>r217-unknown</code><p>I do not have that answer here yet. Send us a request, and Tanika will answer you personally.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-unknown.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-unknown.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-unknown">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-visit">
+  <div class="line"><code>r217-visit</code><p>Crawford Creative Suites is an online building, so there is no storefront to visit. You are welcome to explore all three suites right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-visit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-visit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-visit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r217-wine-glass">
+  <div class="line"><code>r217-wine-glass</code><p>The blinged wine glass is made with custom glitter and rhinestones and sealed with epoxy, so it lasts as beautifully as it looks.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r217-wine-glass.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/r217-wine-glass.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r217-wine-glass">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="sent-217">
+  <div class="line"><code>sent-217</code><p>Your question came up from the lobby, and I have your answer right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/sent-217.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/sent-217.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for sent-217">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="welcome-217">
+  <div class="line"><code>welcome-217</code><p>Welcome to Madam Allure. Please check in.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/welcome-217.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="217/welcome-217.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for welcome-217">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li></ol></section>
+<section><h2>Allure Fusions receptionist (Bhee) <small>38 clips · new takes recorded 2026-11-28</small></h2><ol><li class="clip" data-key="lounge-maker">
+  <div class="line"><code>lounge-maker</code><p>Welcome to the Designer Lounge, where ideas, materials, and technology come together.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/lounge-maker.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/lounge-maker.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for lounge-maker">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-artwork">
+  <div class="line"><code>r305-artwork</code><p>Clean, high-contrast artwork works best. SVG or DXF files are ideal, and a clear PNG, JPG, or PDF can work for many projects.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-artwork.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-artwork.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-artwork">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-bulk">
+  <div class="line"><code>r305-bulk</code><p>Yes, Allure Fusions takes bulk and event orders. Put the quantity on your request, and your quote will reflect it.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-bulk.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-bulk.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-bulk">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-care">
+  <div class="line"><code>r305-care</code><p>Dust printed pieces with a soft, dry or slightly damp cloth. Keep them away from hot cars, direct heat, and long hours of strong sun.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-care.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-care.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-care">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-consult">
+  <div class="line"><code>r305-consult</code><p>Your first 30-minute discovery consultation is free. After that, consultations are scheduled and paid in advance, and they are credited toward an ongoing engagement.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-consult.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-consult.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-consult">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-contact">
+  <div class="line"><code>r305-contact</code><p>Send a request with Build My Project, or email Allure Fusions at allurefusionsfirm@gmail.com.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-contact.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-contact.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-contact">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-deposit">
+  <div class="line"><code>r305-deposit</code><p>Orders of $35 or less are paid in full. Larger orders start with a 60 percent deposit, and the balance and shipping are paid before it ships.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-deposit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-deposit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-deposit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-favors">
+  <div class="line"><code>r305-favors</code><p>Allure Fusions makes event favors and ornaments for parties, showers, and celebrations. For bulk orders, send a request with your quantity and date for a quote.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-favors.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-favors.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-favors">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-files">
+  <div class="line"><code>r305-files</code><p>If you have your own 3D printer, you can order a digital design file instead of a finished piece. Ask for a file-only quote.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-files.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-files.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-files">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-hello">
+  <div class="line"><code>r305-hello</code><p>Hello, and welcome! Ask me about any of our three suites, or tell me what you are looking for.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-hello.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-hello.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-hello">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-hours">
+  <div class="line"><code>r305-hours</code><p>The building is open online any time. Send a request whenever you like, and Tanika will reply by email.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-hours.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-hours.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-hours">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-how-order">
+  <div class="line"><code>r305-how-order</code><p>Tap Build My Project, describe your idea, and add your artwork. We review it and send a quote, and production starts once the deposit is paid.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-how-order.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-how-order.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-how-order">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-laser">
+  <div class="line"><code>r305-laser</code><p>Allure Fusions offers laser engraving and cutting: slate coaster sets, engraved tags, ornaments, and custom signs and gifts.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-laser.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-laser.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-laser">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-lithophane">
+  <div class="line"><code>r305-lithophane</code><p>A lithophane is a 3D printed panel that reveals your photo when it is lit from behind. Lithophane lamps come in several sizes and panel counts.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-lithophane.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-lithophane.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-lithophane">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-material">
+  <div class="line"><code>r305-material</code><p>PLA is great for colorful, detailed decor. PETG is tougher and handles moisture and moderate heat better. Allure Fusions will help you choose for your project.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-material.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-material.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-material">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-myorder">
+  <div class="line"><code>r305-myorder</code><p>You can follow every order and project in My Orders. Tap Log In at the top of the page, and we will email you a secure sign-in link. No password needed.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-myorder.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-myorder.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-myorder">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-nfc">
+  <div class="line"><code>r305-nfc</code><p>An NFC tag links a physical piece to something online. A tap of a phone can open music, a memorial page, a website, or contact details.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-nfc.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-nfc.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-nfc">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-nudge-1">
+  <div class="line"><code>r305-nudge-1</code><p>Have an idea in mind? The Allure Fusions price list has starting prices, and a request with a photo or sketch gets you a quote.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-nudge-1.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-nudge-1.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-nudge-1">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-nudge-2">
+  <div class="line"><code>r305-nudge-2</code><p>Custom pieces make unforgettable gifts. See the Allure Fusions price list, then send a request, and we will bring your idea to life.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-nudge-2.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-nudge-2.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-nudge-2">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-nudge-3">
+  <div class="line"><code>r305-nudge-3</code><p>Ready to start? Check the Allure Fusions price list, then send a request with your details and date.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-nudge-3.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-nudge-3.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-nudge-3">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-owner">
+  <div class="line"><code>r305-owner</code><p>All three suites are run by Tanika Crawford: a licensed cosmetologist and makeup artist, a creative designer, and an AI consultant.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-owner.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-owner.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-owner">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-photos">
+  <div class="line"><code>r305-photos</code><p>Clear photos with good lighting, visible faces, and strong contrast give the best results. Dark, blurry, or small images may need extra preparation.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-photos.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-photos.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-photos">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-prices">
+  <div class="line"><code>r305-prices</code><p>Each business has its own price list inside its suite. Tell me what you are interested in, like fragrance, a lithophane lamp, or an AI audit, and I will point you to the right one.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-prices.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-prices.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-prices">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-print-price">
+  <div class="line"><code>r305-print-price</code><p>3D printed pieces range from bookmarks to vases and lithophane lamps. Current prices are on the Allure Fusions price list, and custom projects are quoted after review.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-print-price.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-print-price.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-print-price">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-returns">
+  <div class="line"><code>r305-returns</code><p>For returns, changes, or a problem with an order, send a request to the suite you ordered from, and Tanika will help you directly.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-returns.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-returns.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-returns">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-rush">
+  <div class="line"><code>r305-rush</code><p>Rush requests are welcome. Choose rush on the form, and we confirm the date during review, before you pay.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-rush.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-rush.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-rush">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-school">
+  <div class="line"><code>r305-school</code><p>Allure Fusions makes School and Organization Sets in your colors and mascot: badge reels, cheer accessories, pens, notebook covers, clipboards, NFC tags, lamps, and awards.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-school.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-school.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-school">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-screen">
+  <div class="line"><code>r305-screen</code><p>Yes, Allure Fusions offers screen printing. Send a request with your design, the items, and the quantity for a quote.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-screen.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-screen.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-screen">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-shipping">
+  <div class="line"><code>r305-shipping</code><p>Yes, we ship. Shipping is added to your final invoice, and local pickup is not offered.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-shipping.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-shipping.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-shipping">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-small-prints">
+  <div class="line"><code>r305-small-prints</code><p>Allure Fusions prints bookmarks, keychains, name tags, ornaments, and puzzle boxes, and any of them can be personalized.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-small-prints.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-small-prints.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-small-prints">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-timing">
+  <div class="line"><code>r305-timing</code><p>Everything is made to order, so timing depends on the project. You will get a timeline when your request is reviewed, and work begins once the payment or deposit is received.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-timing.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-timing.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-timing">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-to-217">
+  <div class="line"><code>r305-to-217</code><p>Madam Allure handles that, in Suite 217 on Floor 2. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-to-217.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-to-217.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-to-217">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-to-412">
+  <div class="line"><code>r305-to-412</code><p>Our AI strategy and automation suite handles that, in Suite 412 on Floor 4. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-to-412.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-to-412.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-to-412">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-unknown">
+  <div class="line"><code>r305-unknown</code><p>I do not have that answer here yet. Send us a request, and Tanika will answer you personally.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-unknown.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-unknown.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-unknown">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-upload">
+  <div class="line"><code>r305-upload</code><p>Attach your JPG, PNG, PDF, SVG, DXF, STL, or 3MF files on the Build My Project form, up to 25 MB each. They stay private.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-upload.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-upload.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-upload">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r305-visit">
+  <div class="line"><code>r305-visit</code><p>Crawford Creative Suites is an online building, so there is no storefront to visit. You are welcome to explore all three suites right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r305-visit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/r305-visit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r305-visit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="sent-305">
+  <div class="line"><code>sent-305</code><p>Your question came up from the lobby, and I have your answer right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/sent-305.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/sent-305.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for sent-305">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="welcome-305">
+  <div class="line"><code>welcome-305</code><p>Welcome to Allure Fusions. Please check in.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/welcome-305.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="305/welcome-305.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for welcome-305">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li></ol></section>
+<section><h2>AI AuthoriTech receptionist (Tanika_Real) <small>35 clips · new takes recorded 2026-11-28</small></h2><ol><li class="clip" data-key="lounge-clarity">
+  <div class="line"><code>lounge-clarity</code><p>Welcome to the AI Clarity Lounge, a practical space for separating AI facts from hype.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/lounge-clarity.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/lounge-clarity.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for lounge-clarity">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-agent">
+  <div class="line"><code>r412-agent</code><p>Custom AI agents can handle customer support, internal knowledge, lead intake, or guided services.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-agent.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-agent.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-agent">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-audit">
+  <div class="line"><code>r412-audit</code><p>The AI Readiness Audit looks at your workflows, tools, data, and risks to find your best opportunities for AI.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-audit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-audit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-audit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-automation">
+  <div class="line"><code>r412-automation</code><p>An automation strategy gives you a practical roadmap. Building connected workflows is quoted per project.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-automation.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-automation.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-automation">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-book">
+  <div class="line"><code>r412-book</code><p>Tap Request an AI readiness conversation and share a little about your business. We will reply to set up your free 30-minute discovery call.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-book.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-book.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-book">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-consult">
+  <div class="line"><code>r412-consult</code><p>Your first 30-minute discovery consultation is free. After that, consultations are scheduled and paid in advance, and they are credited toward an ongoing engagement.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-consult.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-consult.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-consult">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-contact">
+  <div class="line"><code>r412-contact</code><p>Request an AI readiness conversation here, or email us at ai.authoritech@gmail.com.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-contact.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-contact.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-contact">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-deposit">
+  <div class="line"><code>r412-deposit</code><p>Deposits are set in your written proposal, and the balance is due before final handoff.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-deposit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-deposit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-deposit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-hello">
+  <div class="line"><code>r412-hello</code><p>Hello, and welcome! Ask me about any of our three suites, or tell me what you are looking for.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-hello.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-hello.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-hello">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-hours">
+  <div class="line"><code>r412-hours</code><p>The building is open online any time. Send a request whenever you like, and Tanika will reply by email.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-hours.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-hours.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-hours">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-implement">
+  <div class="line"><code>r412-implement</code><p>Workflow implementation is quoted per project. We design and build the connected workflows with you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-implement.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-implement.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-implement">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-lms">
+  <div class="line"><code>r412-lms</code><p>Learning systems consulting covers LMS administration, reporting, certification workflows, and integrations.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-lms.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-lms.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-lms">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-myorder">
+  <div class="line"><code>r412-myorder</code><p>You can follow every order and project in My Orders. Tap Log In at the top of the page, and we will email you a secure sign-in link. No password needed.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-myorder.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-myorder.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-myorder">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-nudge-1">
+  <div class="line"><code>r412-nudge-1</code><p>Curious where AI fits your business? Your first 30-minute discovery consultation is free, and our price list shows every service.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-nudge-1.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-nudge-1.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-nudge-1">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-nudge-2">
+  <div class="line"><code>r412-nudge-2</code><p>Tell us one task that eats up your week. The price list has the details, and a free discovery call shows how it could run on its own.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-nudge-2.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-nudge-2.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-nudge-2">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-nudge-3">
+  <div class="line"><code>r412-nudge-3</code><p>Ready for the next step? Review our price list, then request your free discovery call.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-nudge-3.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-nudge-3.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-nudge-3">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-owner">
+  <div class="line"><code>r412-owner</code><p>All three suites are run by Tanika Crawford: a licensed cosmetologist and makeup artist, a creative designer, and an AI consultant.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-owner.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-owner.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-owner">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-portal">
+  <div class="line"><code>r412-portal</code><p>We build custom portals and business command centers that bring your tools and information into one place. Each one is quoted per project.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-portal.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-portal.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-portal">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-prices">
+  <div class="line"><code>r412-prices</code><p>Each business has its own price list inside its suite. Tell me what you are interested in, like fragrance, a lithophane lamp, or an AI audit, and I will point you to the right one.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-prices.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-prices.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-prices">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-privacy">
+  <div class="line"><code>r412-privacy</code><p>Keep confidential or customer information out of AI tools unless your organization has approved them. We help set those rules as part of responsible AI planning.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-privacy.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-privacy.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-privacy">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-process">
+  <div class="line"><code>r412-process</code><p>It starts with a free 30-minute discovery call. You then get a written proposal with scope, timeline, and price, and work begins once you accept it.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-process.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-process.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-process">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-replace">
+  <div class="line"><code>r412-replace</code><p>AI works best as a tool that supports people. Human judgment, accountability, and relationships stay essential, and we design around that.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-replace.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-replace.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-replace">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-returns">
+  <div class="line"><code>r412-returns</code><p>For returns, changes, or a problem with an order, send a request to the suite you ordered from, and Tanika will help you directly.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-returns.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-returns.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-returns">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-shipping">
+  <div class="line"><code>r412-shipping</code><p>Everything is delivered virtually, so nothing ships. Documents, tools, and training are shared digitally.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-shipping.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-shipping.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-shipping">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-small-biz">
+  <div class="line"><code>r412-small-biz</code><p>We work with solo owners and small teams as well as larger ones, and we start with what takes most of your time.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-small-biz.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-small-biz.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-small-biz">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-start">
+  <div class="line"><code>r412-start</code><p>Start with a free 30-minute discovery consultation. From there, an AI Readiness Audit shows where AI can help most.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-start.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-start.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-start">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-timing">
+  <div class="line"><code>r412-timing</code><p>Timelines depend on the scope. Yours is set in your written proposal, after the free discovery call.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-timing.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-timing.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-timing">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-to-217">
+  <div class="line"><code>r412-to-217</code><p>Madam Allure handles that, in Suite 217 on Floor 2. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-to-217.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-to-217.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-to-217">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-to-305">
+  <div class="line"><code>r412-to-305</code><p>Allure Fusions handles that, in Suite 305 on Floor 3. Take the elevator there, and their receptionist will help you.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-to-305.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-to-305.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-to-305">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-training">
+  <div class="line"><code>r412-training</code><p>Team AI training offers practical, role-focused sessions that help your team use AI responsibly and confidently.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-training.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-training.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-training">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-unknown">
+  <div class="line"><code>r412-unknown</code><p>I do not have that answer here yet. Send us a request, and Tanika will answer you personally.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-unknown.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-unknown.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-unknown">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-virtual">
+  <div class="line"><code>r412-virtual</code><p>Yes, our services are delivered virtually, and documents, tools, and training materials are shared digitally.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-virtual.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-virtual.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-virtual">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="r412-visit">
+  <div class="line"><code>r412-visit</code><p>Crawford Creative Suites is an online building, so there is no storefront to visit. You are welcome to explore all three suites right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/r412-visit.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/r412-visit.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for r412-visit">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="sent-412">
+  <div class="line"><code>sent-412</code><p>Your question came up from the lobby, and I have your answer right here.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/sent-412.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/sent-412.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for sent-412">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li>
+<li class="clip" data-key="welcome-412">
+  <div class="line"><code>welcome-412</code><p>Welcome to AI AuthoriTech. Please check in.</p></div>
+  <div class="players">
+    <label>On the site now<audio controls preload="none" src="../audio/welcome-412.mp3"></audio></label>
+    <label>New take<audio controls preload="none" src="412/welcome-412.mp3"></audio></label>
+  </div>
+  <div class="pick" role="group" aria-label="Choice for welcome-412">
+    <button type="button" data-v="keep">Keep current</button><button type="button" data-v="new">Use new</button>
+  </div>
+</li></ol></section></main>
+<script>
+const KEY='ccs-voice-review';let picks={};try{picks=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const paint=()=>document.querySelectorAll('.clip').forEach(c=>{c.classList.remove('keep','new');if(picks[c.dataset.key])c.classList.add(picks[c.dataset.key])});
+document.addEventListener('click',e=>{const b=e.target.closest('.pick button');if(!b)return;const k=b.closest('.clip').dataset.key;picks[k]=picks[k]===b.dataset.v?undefined:b.dataset.v;try{localStorage.setItem(KEY,JSON.stringify(picks))}catch(e){}paint()});
+document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()}),true);
+document.getElementById('copy').addEventListener('click',async()=>{const n=Object.entries(picks).filter(([,v])=>v==='new').map(([k])=>k),k=Object.entries(picks).filter(([,v])=>v==='keep').map(([k])=>k);const t='Use new: '+(n.join(', ')||'none')+'\nKeep current: '+(k.join(', ')||'none');try{await navigator.clipboard.writeText(t);document.getElementById('copy').textContent='Copied'}catch(e){prompt('Copy this:',t)}});
+paint();
+</script></body></html>
