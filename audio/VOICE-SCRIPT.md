@@ -1,6 +1,6 @@
 # Voice recording script (ElevenLabs)
 
-Generated 2026-11-28 by `node build/voice-script.mjs` from the site's answer lists. Do not edit by hand; change `build/faq.js` or `build/voice.js` and run it again.
+Generated 2026-12-08 by `node build/voice-script.mjs` from the site's answer lists. Do not edit by hand; change `build/faq.js` or `build/voice.js` and run it again.
 
 **133 lines.** Save each as an MP3 with the exact file name into `audio/`. A line works on the site as soon as its file is there. "Type this" spells out numbers and short forms so the voice reads them naturally; the site shows the "On screen" text.
 
