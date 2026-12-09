@@ -24,7 +24,7 @@ const ARRIVAL_PAUSE = 1300;
 const STARTED_IN_PANEL = /access_token|^#(login|projects|admin)/.test(location.hash);
 const AUDIO = '../audio/';
 const KEY = 'ccs-sound';
-const MUSIC_VOLUME = 0.11;   // owner, Dec 8: "Thankful for It All", soft under the voices (Dec 8: raised from 7% to 11%, owner)
+const MUSIC_VOLUME = 0.09;   // owner, Dec 8: "Thankful for It All", soft under the voices (Dec 8, owner: 9%, so it never sounds over the voices)
 
 const LINES = {
   greeting: 'Welcome to Crawford Creative Suites. How may I direct you?', // owner, Nov 28
