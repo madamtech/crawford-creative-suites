@@ -5,6 +5,8 @@
 // Brand recolor: gold/brass -> metallic rose gold, cool greys -> taupe,
 // live indicators -> teal. Layout, sizes and images are unchanged.
 import { readFileSync, writeFileSync } from 'node:fs';
+// Each build gets a new version number so browsers load the newest code right away.
+const BUILD = Date.now().toString(36);
 
 const here = (p) => new URL(p, import.meta.url);
 const read = (p) => readFileSync(here(p), 'utf8');
@@ -405,13 +407,13 @@ writeFileSync(here('../suites/index.html'), `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@1,600&family=Instrument+Serif:ital@0;1&family=Lora:ital,wght@0,500;0,600;1,500&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=${BUILD}">
 </head>
 <body class="antialiased">
 <div id="app"></div>
 <noscript><p style="padding:2rem;font-family:Georgia,serif">Please turn on JavaScript to tour Crawford Creative Suites.</p></noscript>
 <script src="backend-config.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=${BUILD}"></script>
 </body>
 </html>
 `);
