@@ -24,7 +24,7 @@ const ARRIVAL_PAUSE = 1300;
 const STARTED_IN_PANEL = /access_token|^#(login|projects|admin)/.test(location.hash);
 const AUDIO = '../audio/';
 const KEY = 'ccs-sound';
-const MUSIC_VOLUME = 0.09;   // owner, Dec 8: "Thankful for It All", soft under the voices (Dec 8, owner: 9%, so it never sounds over the voices)
+const MUSIC_VOLUME = 0.05;   // owner, Dec 8: one steady 5% level, lobby only (no rising or dipping)
 
 const LINES = {
   greeting: 'Welcome to Crawford Creative Suites. How may I direct you?', // owner, Nov 28
@@ -146,25 +146,13 @@ function fadeTo(target, ms = 1200) {
     } else music.volume = Math.max(0, Math.min(1, v));
   }, 50);
 }
-// Owner, Dec 8: the music must never sound over a voice. While the concierge or
-// a receptionist is speaking it dips to about a third, then comes back up.
-const DUCKED = MUSIC_VOLUME * 0.35;
-const speaking = () => !!(current && !current.paused) || !!(window.speechSynthesis && speechSynthesis.speaking);
-let musicTarget = 0;
-function musicLevel() { return speaking() ? DUCKED : MUSIC_VOLUME; }
+const inLobby = () => !!document.querySelector('.lobby-scene');
 function syncMusic() {
-  const inLobby = !!document.querySelector('.lobby-scene');
-  if (on && inLobby && musicOk) {
-    musicTarget = musicLevel();
-    if (music.paused) music.play().then(() => fadeTo(musicTarget)).catch(() => {});
-    else fadeTo(musicTarget);
-  } else if (!music.paused) { musicTarget = 0; fadeTo(0, 800); }
+  if (on && inLobby() && musicOk) {
+    if (music.paused) music.play().then(() => { if (inLobby()) fadeTo(MUSIC_VOLUME); else { music.volume = 0; music.pause(); } }).catch(() => {});
+    else fadeTo(MUSIC_VOLUME);
+  } else if (!music.paused) fadeTo(0, 800);
 }
-setInterval(() => {
-  if (music.paused || musicTarget === 0) return;
-  const t = musicLevel();
-  if (t !== musicTarget) { musicTarget = t; fadeTo(t, t < MUSIC_VOLUME ? 300 : 900); }
-}, 200);
 
 window.ccsVoice = {
   isOn: () => on,
