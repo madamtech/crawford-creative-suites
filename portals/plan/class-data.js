@@ -147,7 +147,7 @@ window.CURRICULUM = {
     [
      "Your job inventory",
      8,
-     "Fill in the job inventory live. Show your own: Madam Allure, Allure Fusions and AI AuthoriTech."
+     "Fill in the job inventory live for one example business."
     ],
     [
      "Automate, Assist or Keep",
@@ -637,9 +637,9 @@ window.CURRICULUM = {
      0
     ],
     [
-     "Why give each business its own accent color?",
+     "Why choose one accent color and use it everywhere?",
      [
-      "So you always know which business you are in",
+      "So your portal always feels like your brand",
       "It is required",
       "To use more ink",
       "No reason"
@@ -1432,7 +1432,7 @@ window.CURRICULUM = {
    "n": "B1",
    "title": "Floor Plan",
    "design": "Tower",
-   "outcome": "Members plan an interactive website as a building: lobby, a suite for each business, lounges.",
+   "outcome": "Members plan an interactive website for their one business, in whatever style fits.",
    "lessons": [
     [
      "From pages to places",
@@ -1442,7 +1442,7 @@ window.CURRICULUM = {
     [
      "Map your building",
      12,
-     "Floors, desks, lounges for each brand."
+     "Rooms or pages for one business: welcome, offers, contact, and tips if wanted."
     ]
    ],
    "exercise": "Sketch your building map.",
@@ -1453,9 +1453,9 @@ window.CURRICULUM = {
    ],
    "quiz": [
     [
-     "Each business gets:",
+     "Your website plan should fit:",
      [
-      "Its own suite",
+      "Your one business",
       "Nothing",
       "A pop-up",
       "An ad"

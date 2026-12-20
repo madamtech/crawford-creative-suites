@@ -30,7 +30,7 @@ window.EVENTS = {
     start: [{ type: 'thread', format: 'async', title: 'Introduce Yourself Thread', mins: 15, note: 'Pinned thread; reply to each introduction once a week.' }],
     map: [{ type: 'thread', format: 'async', title: 'Hat Count Thread', mins: 15, note: 'Members post their job totals; you sort a few in the comments.' }],
     gather: [{ type: 'thread', format: 'async', title: 'Essentials Check-In Thread', mins: 15, note: 'Members share which essentials they gathered; you point out anything missing.' }],
-    m1: [{ type: 'thread', format: 'recorded', title: 'My Tool Stack Tour', mins: 6, note: 'Short recording: the tools behind your businesses and what each sends to your portals.' }],
+    m1: [{ type: 'thread', format: 'recorded', title: 'My Tool Stack Tour', mins: 6, note: 'Short recording: the tools behind one business and what each sends to the portal.' }],
     first: [{ type: 'thread', format: 'async', title: 'First Portal Show and Tell Thread', mins: 20, note: 'Suite members post their first portal; you give one tip each.' }],
     look: [{ type: 'thread', format: 'async', title: 'Brand Kit Share Thread', mins: 15, note: 'Members post their brand cards; you react and give one tip each.' }],
     today: [{ type: 'workshop', format: 'recorded', title: 'From Plan to Portal: Suite Preview', mins: 10, note: 'Recorded: a finished Portal Plan next to the portal it becomes in the Suite, ending with the Suite invitation.' }],

@@ -121,7 +121,7 @@ About page
 You're great at making things. Running the business behind them is a different job: orders in your DMs, supplies you forgot to reorder, follow-ups you never sent, and the same tasks every day by hand.
 PortaLux Lounge is where you build the back office of your business: one branded portal that shows your orders, inventory, customers and finances at a glance, and a schedule that handles your daily and weekly tasks for you. Everything is built with free AI tools, in your own colors, and you own it.
 It's a lounge, not a lecture hall. Come in, build at your own pace, and nothing is required. Start free in the Lobby with six classes that get you ready: map your business, gather your essentials, check your connections, pull together your brand kit and finish your Portal Plan. Move up to the Suite, where your plan becomes your portal over the 13-week Build Season. The Penthouse adds the Front Door track for an interactive website and monthly Hot Seats.
-I'm Tanika Crawford. I run Madam Allure and Allure Fusions, and through AI AuthoriTech I build AI systems for businesses. I built a portal for each of my businesses, and everything I teach here is something I use every day.
+I'm Tanika Crawford. I run Madam Allure and Allure Fusions, and through AI AuthoriTech I build AI systems for businesses. I built my own portal, and everything I teach here is something I use every day. I teach the process, and you decide what to build.
 
 ## Tiers and classes
 
@@ -143,7 +143,7 @@ Each tier includes everything below it. Classes open one at a time, in order.
 - Outcome: Members list every job they do and see which ones a portal and automation can take over.
 - Lessons:
   - The hats you wear (6 min): Every job in a small business: making, selling, shipping, messages, money, marketing.
-  - Your job inventory (8 min): Fill in the job inventory live. Show your own: Madam Allure, Allure Fusions and AI AuthoriTech.
+  - Your job inventory (8 min): Fill in the job inventory live for one example business.
   - Automate, Assist or Keep (7 min): Sort each job. Show your automations board (Running, Ready to Build, Planned).
 
 #### L3 · The Essentials
@@ -290,10 +290,10 @@ Each tier includes everything below it. Classes open one at a time, in order.
 
 #### B1 · The Floor Plan
 
-- Outcome: Members plan an interactive website as a building: lobby, a suite for each business, lounges.
+- Outcome: Members plan an interactive website for their one business, in whatever style fits.
 - Lessons:
   - From pages to places (10 min): Show the Crawford Creative Suites entrance, lobby and suites.
-  - Map your building (12 min): Floors, desks, lounges for each brand.
+  - Map your building (12 min): Rooms or pages for one business: welcome, offers, contact, and tips if wanted.
 
 #### B2 · Set the Scene
 
@@ -366,7 +366,7 @@ Each tier includes everything below it. Classes open one at a time, in order.
 - L1 · Welcome to the Lounge: Introduce Yourself Thread (Post, no live, 15 min). Pinned thread; reply to each introduction once a week.
 - L2 · The Blueprint: Hat Count Thread (Post, no live, 15 min). Members post their job totals; you sort a few in the comments.
 - L3 · The Essentials: Essentials Check-In Thread (Post, no live, 15 min). Members share which essentials they gathered; you point out anything missing.
-- L4 · Connections Check: My Tool Stack Tour (Recorded ahead, 6 min). Short recording: the tools behind your businesses and what each sends to your portals.
+- L4 · Connections Check: My Tool Stack Tour (Recorded ahead, 6 min). Short recording: the tools behind one business and what each sends to the portal.
 - L5 · Signature Style: Brand Kit Share Thread (Post, no live, 15 min). Members post their brand cards; you react and give one tip each.
 - L6 · The Portal Plan: From Plan to Portal: Suite Preview (Recorded ahead, 10 min). Recorded: a finished Portal Plan next to the portal it becomes in the Suite, ending with the Suite invitation.
 - 1 · The First Portal: First Portal Show and Tell Thread (Post, no live, 20 min). Suite members post their first portal; you give one tip each.
