@@ -1,4 +1,4 @@
-/* Events for PortalLux Lounge. Rule: no more than ONE live a week.
+/* Events for PortaLux Lounge. Rule: no more than ONE live a week.
    The weekly live is the Lounge Live for the class of the week (screen share, camera optional).
    On-camera specials are rare, and they replace that week's Lounge Live instead of adding a second one.
    Everything else is recorded ahead (screen and voice, no face needed) or a post you answer in your own time.
@@ -59,8 +59,8 @@ window.EVENTS = {
     { type: 'live', format: 'voice', title: 'Lounge Live (weekly)', mins: 30, tier: 'suite', how: 'Weekly, one set day and time', note: 'Drop-in help for the class of the week. The teaching is pre-recorded, so this is questions and screen shares only.' },
     { type: 'qa', format: 'voice', title: 'Open Lounge Q&A', mins: 45, tier: 'lobby', how: 'Monthly: one Lounge Live a month is opened to free members', note: 'Not an extra live. That week’s Lounge Live is open to everyone, and ends with your Suite invitation.' },
     { type: 'celebrate', format: 'camera', title: 'Build Season Graduation Showcase', mins: 60, tier: 'suite', how: 'Every season, Graduation week (replaces that week’s Lounge Live)', note: 'Members present their portals.' },
-    { type: 'challenge', format: 'recorded', title: 'PortalLux Week: 5-Day Portal Challenge', mins: 10, tier: 'lobby', how: 'Quarterly: 5 short recorded daily lessons', note: 'Day 1 map, Day 2 first portal, Day 3 brand card, Day 4 Today page, Day 5 showcase thread. Your main growth event, with no extra lives.' },
-    { type: 'celebrate', format: 'camera', title: 'PortalLux Week Finale', mins: 30, tier: 'lobby', how: 'Quarterly, last day of the challenge (replaces that week’s Lounge Live)', note: 'Celebrate challenge builds and open founding spots.' },
+    { type: 'challenge', format: 'recorded', title: 'PortaLux Week: 5-Day Portal Challenge', mins: 10, tier: 'lobby', how: 'Quarterly: 5 short recorded daily lessons', note: 'Day 1 map, Day 2 first portal, Day 3 brand card, Day 4 Today page, Day 5 showcase thread. Your main growth event, with no extra lives.' },
+    { type: 'celebrate', format: 'camera', title: 'PortaLux Week Finale', mins: 30, tier: 'lobby', how: 'Quarterly, last day of the challenge (replaces that week’s Lounge Live)', note: 'Celebrate challenge builds and open founding spots.' },
     { type: 'hot', format: 'recorded', title: 'Penthouse Hot Seat Review', mins: 30, tier: 'penthouse', how: 'Monthly, recorded', note: 'You record fixes for 3 or 4 Penthouse members’ builds, screen and voice.' },
     { type: 'welcome', format: 'recorded', title: 'New Member Welcome Video', mins: 5, tier: 'lobby', how: 'Recorded once, pinned', note: 'Tour of the Lounge and how to start. Update when tiers change.' },
     { type: 'thread', format: 'async', title: 'Wins Friday', mins: 15, tier: 'lobby', how: 'Weekly post', note: 'Celebrate wins; spotlight one member portal.' },

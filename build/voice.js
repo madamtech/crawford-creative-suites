@@ -24,7 +24,9 @@ const ARRIVAL_PAUSE = 1300;
 const STARTED_IN_PANEL = /access_token|^#(login|projects|admin)/.test(location.hash);
 const AUDIO = '../audio/';
 const KEY = 'ccs-sound';
-const MUSIC_VOLUME = 0.05;   // owner, Dec 8: one steady 5% level, lobby only (no rising or dipping)
+// Owner, Dec 20: softer again. The music FILE itself is now quiet (about 20 dB under the receptionist), because
+// iPhones ignore a page's volume setting. Before, phones played it at full loudness. Original kept: audio/lobby-music.mp3
+const MUSIC_VOLUME = 0.8;
 
 const LINES = {
   greeting: 'Welcome to Crawford Creative Suites. How may I direct you?', // owner, Nov 28
@@ -128,7 +130,7 @@ function deviceSpeak(text, key = '') {
 
 // ---------- lobby music ----------
 const music = new Audio();
-fetch(AUDIO + 'clips.json').then((r) => r.ok ? r.json() : null).then((list) => { if (!list || list.includes('lobby-music')) music.src = AUDIO + 'lobby-music.mp3'; else musicOk = false; }).catch(() => { music.src = AUDIO + 'lobby-music.mp3'; });
+fetch(AUDIO + 'clips.json').then((r) => r.ok ? r.json() : null).then((list) => { if (!list || list.includes('lobby-music-soft')) music.src = AUDIO + 'lobby-music-soft.mp3'; else musicOk = false; }).catch(() => { music.src = AUDIO + 'lobby-music-soft.mp3'; });
 music.loop = true;
 music.volume = 0;
 let musicOk = true;
@@ -149,7 +151,7 @@ function fadeTo(target, ms = 1200) {
 const inLobby = () => !!document.querySelector('.lobby-scene');
 function syncMusic() {
   if (on && inLobby() && musicOk) {
-    if (music.paused) music.play().then(() => { if (inLobby()) fadeTo(MUSIC_VOLUME); else { music.volume = 0; music.pause(); } }).catch(() => {});
+    if (music.paused) music.play().then(() => { if (inLobby()) fadeTo(MUSIC_VOLUME, 3000); else { music.volume = 0; music.pause(); } }).catch(() => {});
     else fadeTo(MUSIC_VOLUME);
   } else if (!music.paused) fadeTo(0, 800);
 }

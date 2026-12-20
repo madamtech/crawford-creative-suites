@@ -1,4 +1,4 @@
-/* Weekly engagement posts for PortalLux Lounge. No dates yet.
+/* Weekly engagement posts for PortaLux Lounge. No dates yet.
    The season runs: 6 Lobby weeks (launch and onboarding), then the 12-week Build Season, then Graduation week.
    Each week has 7 posts built from the class of the week. Wording follows Tanika's voice: warm, direct, no dashes. */
 window.ENGAGE = {

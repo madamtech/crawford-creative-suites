@@ -2,7 +2,7 @@
    To rename the community, change COMMUNITY. Free (Lobby) classes are preparation only; all building happens in the Suite.
    Each class: id, tier, n, title, design (cover), outcome, lessons [title, minutes, what to show], exercise, challenge, quiz [q, answers, correct], notes, docs, proof. */
 window.CURRICULUM = {
- "COMMUNITY": "PortalLux Lounge",
+ "COMMUNITY": "PortaLux Lounge",
  "tiers": {
   "lobby": "Lobby (free)",
   "suite": "Suite (Builder)",
@@ -27,7 +27,7 @@ window.CURRICULUM = {
    "One Lounge Live a month opened to everyone."
   ],
   [
-   "PortalLux Week",
+   "PortaLux Week",
    "The quarterly 5-day challenge, free to join."
   ],
   [
@@ -49,7 +49,7 @@ window.CURRICULUM = {
    "id": "start",
    "tier": "lobby",
    "n": "L1",
-   "title": "Welcome to the Lounge",
+   "title": "Welcome Lounge",
    "design": "Tower",
    "outcome": "Members know how the community works, pick their track and post an introduction.",
    "lessons": [
@@ -135,7 +135,7 @@ window.CURRICULUM = {
    "id": "map",
    "tier": "lobby",
    "n": "L2",
-   "title": "The Blueprint",
+   "title": "Blueprint",
    "design": "Hub",
    "outcome": "Members list every job they do and see which ones a portal and automation can take over.",
    "lessons": [
@@ -215,7 +215,7 @@ window.CURRICULUM = {
    "id": "gather",
    "tier": "lobby",
    "n": "L3",
-   "title": "The Essentials",
+   "title": "Business Directory",
    "design": "Hub",
    "outcome": "Members gather everything their portal will need: products, prices, policies, suppliers and where orders come from, in one place.",
    "lessons": [
@@ -286,7 +286,7 @@ window.CURRICULUM = {
    "id": "m1",
    "tier": "lobby",
    "n": "L4",
-   "title": "Connections Check",
+   "title": "Access Point",
    "design": "Hub",
    "outcome": "Members list the tools they already use, decide what needs to connect to their portal, and set up a free AI assistant safely.",
    "lessons": [
@@ -357,7 +357,7 @@ window.CURRICULUM = {
    "id": "look",
    "tier": "lobby",
    "n": "L5",
-   "title": "Signature Style",
+   "title": "Brand Atelier",
    "design": "Compact",
    "outcome": "Members gather their brand kit: colors, fonts, logo files and a brand card they will paste into every build later.",
    "lessons": [
@@ -427,7 +427,7 @@ window.CURRICULUM = {
    "id": "today",
    "tier": "lobby",
    "n": "L6",
-   "title": "The Portal Plan",
+   "title": "Portal Blueprint",
    "design": "Tower",
    "outcome": "Members turn their blueprint, essentials, connections and brand kit into one portal plan: the pages they need and what their Today page should show.",
    "lessons": [
@@ -497,7 +497,7 @@ window.CURRICULUM = {
    "id": "first",
    "tier": "suite",
    "n": "1",
-   "title": "The First Portal",
+   "title": "Portal Genesis",
    "design": "Laptop",
    "outcome": "Members make a working one-page HTML portal with free AI and open it in their browser.",
    "lessons": [
@@ -583,7 +583,7 @@ window.CURRICULUM = {
    "id": "m4",
    "tier": "suite",
    "n": "2",
-   "title": "The Grand Lobby",
+   "title": "Design Suite",
    "design": "Compact",
    "outcome": "Members build a real portal shell in their brand and save a brand card they reuse in every build.",
    "lessons": [
@@ -669,7 +669,7 @@ window.CURRICULUM = {
    "id": "m2",
    "tier": "suite",
    "n": "3",
-   "title": "The Skills Vault",
+   "title": "Skills Vault",
    "design": "Compact",
    "outcome": "Members turn what they have already done in AI chats into reusable skill cards.",
    "lessons": [
@@ -738,7 +738,7 @@ window.CURRICULUM = {
    "id": "m3",
    "tier": "suite",
    "n": "4",
-   "title": "The Daily Rhythm",
+   "title": "Clockwork",
    "design": "Gear",
    "outcome": "Every daily, weekly and monthly task is on a calendar and marked Automate, Assist or Keep.",
    "lessons": [
@@ -807,7 +807,7 @@ window.CURRICULUM = {
    "id": "m5",
    "tier": "suite",
    "n": "5",
-   "title": "The Front Desk",
+   "title": "Front Desk",
    "design": "Laptop",
    "outcome": "A custom order form with lead times that lands new orders on the board.",
    "lessons": [
@@ -876,7 +876,7 @@ window.CURRICULUM = {
    "id": "m6",
    "tier": "suite",
    "n": "6",
-   "title": "The Order Runway",
+   "title": "Order Flow",
    "design": "Gear",
    "outcome": "Every order moves from Inquiry to Shipped on one board.",
    "lessons": [
@@ -945,7 +945,7 @@ window.CURRICULUM = {
    "id": "m7",
    "tier": "suite",
    "n": "7",
-   "title": "Plugged In",
+   "title": "Connection Hub",
    "design": "Hub",
    "outcome": "Shop exports and sheets feed one data file that refreshes daily.",
    "lessons": [
@@ -1014,7 +1014,7 @@ window.CURRICULUM = {
    "id": "m8",
    "tier": "suite",
    "n": "8",
-   "title": "The Stockroom",
+   "title": "Stockroom",
    "design": "Tower",
    "outcome": "A stock list for filament, ingredients or supplies with low-stock alerts.",
    "lessons": [
@@ -1084,7 +1084,7 @@ window.CURRICULUM = {
    "id": "m9",
    "tier": "suite",
    "n": "9",
-   "title": "The Lounge View",
+   "title": "Command Center",
    "design": "Laptop",
    "outcome": "Members build their Today page and morning dashboard from their Portal Plan and install it as an app on phone and desktop.",
    "lessons": [
@@ -1153,7 +1153,7 @@ window.CURRICULUM = {
    "id": "m10",
    "tier": "suite",
    "n": "10",
-   "title": "The Concierge Desk",
+   "title": "AI Concierge",
    "design": "Compact",
    "outcome": "A message library in their voice, branded email, and a follow-up survey.",
    "lessons": [
@@ -1292,7 +1292,7 @@ window.CURRICULUM = {
    "id": "m12",
    "tier": "suite",
    "n": "12",
-   "title": "The Rate Card",
+   "title": "Finance Suite",
    "design": "Compact",
    "outcome": "Members build a rate card: costs, pricing that covers their time, and a weekly business summary with exports.",
    "lessons": [
@@ -1361,7 +1361,7 @@ window.CURRICULUM = {
    "id": "m13",
    "tier": "suite",
    "n": "13",
-   "title": "The Back Office",
+   "title": "Back Office",
    "design": "Tower",
    "outcome": "Members set up their back office: SOPs, a settings or formula library, a helper handoff and a maintenance routine.",
    "lessons": [
@@ -1430,7 +1430,7 @@ window.CURRICULUM = {
    "id": "b1",
    "tier": "penthouse",
    "n": "B1",
-   "title": "The Floor Plan",
+   "title": "Floor Plan",
    "design": "Tower",
    "outcome": "Members plan an interactive website as a building: lobby, a suite for each business, lounges.",
    "lessons": [
@@ -1493,7 +1493,7 @@ window.CURRICULUM = {
    "id": "b2",
    "tier": "penthouse",
    "n": "B2",
-   "title": "Set the Scene",
+   "title": "Scene Studio",
    "design": "Tower",
    "outcome": "Consistent lobby, desk and lounge images made in ChatGPT in brand colors.",
    "lessons": [
@@ -1556,7 +1556,7 @@ window.CURRICULUM = {
    "id": "b3",
    "tier": "penthouse",
    "n": "B3",
-   "title": "The Elevator",
+   "title": "Elevator",
    "design": "Laptop",
    "outcome": "Elevator floors, check-in tablets and product buttons that open shop pages.",
    "lessons": [
@@ -1619,7 +1619,7 @@ window.CURRICULUM = {
    "id": "b4",
    "tier": "penthouse",
    "n": "B4",
-   "title": "The Concierge Voice",
+   "title": "Concierge Voice",
    "design": "Hub",
    "outcome": "A concierge and receptionists with natural voices and lobby music.",
    "lessons": [
@@ -1745,7 +1745,7 @@ window.CURRICULUM = {
    "id": "b6",
    "tier": "penthouse",
    "n": "B6",
-   "title": "The Private Entrance",
+   "title": "Private Gateway",
    "design": "Hub",
    "outcome": "Website orders and forms flow into the portal built in the Suite.",
    "lessons": [

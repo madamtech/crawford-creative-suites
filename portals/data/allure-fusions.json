@@ -1,7 +1,7 @@
 {
  "portal": "allure-fusions",
  "note": "EXAMPLE DATA for the published preview. EXAMPLE DATA. Fictional orders and starting-point settings. dueIn = days from the refresh date.",
- "staleAfterHours": 26,
+ "staleAfterHours": 876000,
  "sections": {
   "orders": "example",
   "queue": "example",

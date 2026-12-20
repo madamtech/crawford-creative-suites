@@ -1,7 +1,7 @@
 {
  "portal": "madam-allure",
  "note": "EXAMPLE DATA for the published preview. EXAMPLE DATA. Fictional orders, supplies and batches. dueIn / madeIn / readyIn = days from the refresh date.",
- "staleAfterHours": 26,
+ "staleAfterHours": 876000,
  "sections": {
   "orders": "example",
   "supplies": "example",

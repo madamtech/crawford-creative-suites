@@ -104,3 +104,6 @@ header.bar .tab[aria-selected="true"]{background:var(--pa-fill) !important;borde
   body.printing-qr #qr-sheet{position:absolute;left:0;top:0;width:100%}
   body.printing-qr .qr-label{break-inside:avoid;border:1px solid #999}
 }
+
+/* Phones (Dec 20): wide tables swipe sideways inside their card instead of being cut off. */
+@media (max-width:620px){.k-tbl,.card table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}}

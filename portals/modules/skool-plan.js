@@ -1,4 +1,4 @@
-// PortalLux Lounge plan views for the Skool community portal (owner, Nov 28, 2026).
+// PortaLux Lounge plan views for the Skool community portal (owner, Nov 28, 2026).
 // Reads the same plan files the curriculum pages use, so the portal always matches the plan:
 //   class-data.js (window.CURRICULUM), events-data.js (window.EVENTS), engagement-data.js (window.ENGAGE)
 // Source: AI AuthoriTech > Skool Community > Content > Curriculum.
@@ -12,7 +12,7 @@
 
   // Tiers, from the Skool setup map (Nov 27): each tier includes everything below it.
   var TIERS = [
-    { id: 'lobby', name: 'Lobby', price: 'Free', count: '6 classes', what: 'Preparation only. Members finish with a complete Portal Plan; all building happens in the Suite. Monthly Open Lounge Q&A, quarterly PortalLux Week challenge, weekly Build Season sneak peeks, Wins Friday.' },
+    { id: 'lobby', name: 'Lobby', price: 'Free', count: '6 classes', what: 'Preparation only. Members finish with a complete Portal Plan; all building happens in the Suite. Monthly Open Lounge Q&A, quarterly PortaLux Week challenge, weekly Build Season sneak peeks, Wins Friday.' },
     { id: 'suite', name: 'Suite (Builder)', price: 'Founding $27/mo, then $47', count: '19 classes (Lobby 6 + Build Season 13)', what: 'Pre-recorded Build-Along video every week, weekly Lounge Live drop-in help, template and prompt vault, Show Your Build feedback. Graduation week and Showcase.' },
     { id: 'penthouse', name: 'Penthouse (Premium)', price: 'Founding $77/mo, then $127 · capped at 25', count: '25 classes (Suite 19 + The Front Door 6)', what: 'Monthly Hot Seat review, one recorded review of your system a month, early access to new templates, same-day answers. Natural place to offer Build With Me (1:1, from the $125/hour service menu).' },
   ];
@@ -50,9 +50,9 @@
   var byTier = function (t) { return C.classes.filter(function (c) { return c.tier === t; }); };
   // One Markdown file of the whole plan (for NotebookLM or other tools); built by
   // Skool Community/Plans/make-plan-export.mjs. The published copy sets window.SKOOL_PLAN_EXPORT.
-  var exportUrl = window.SKOOL_PLAN_EXPORT || '../../AI AuthoriTech/Skool Community/Plans/PortalLux Lounge Plan - for NotebookLM.md';
-  var exportBar = '<div class="even one"><div class="card"><div class="toolbar"><a class="btn" href="' + E(exportUrl) + '" download="PortalLux Lounge Plan.md">Download the full plan (for NotebookLM)</a><span class="k-hint">One Markdown file with the setup map, tiers, all classes and lessons, events and engagement posts. Upload it to NotebookLM as a source to make diagrams.</span></div></div></div>';
-  var classesHtml = head('PortalLux Lounge', 'Tiers & classes', C.classes.length + ' classes · ' + Object.keys(C.tiers).length + ' tiers') + exportBar +
+  var exportUrl = window.SKOOL_PLAN_EXPORT || '../../AI AuthoriTech/Skool Community/Plans/PortaLux Lounge Plan - for NotebookLM.md';
+  var exportBar = '<div class="even one"><div class="card"><div class="toolbar"><a class="btn" href="' + E(exportUrl) + '" download="PortaLux Lounge Plan.md">Download the full plan (for NotebookLM)</a><span class="k-hint">One Markdown file with the setup map, tiers, all classes and lessons, events and engagement posts. Upload it to NotebookLM as a source to make diagrams.</span></div></div></div>';
+  var classesHtml = head('PortaLux Lounge', 'Tiers & classes', C.classes.length + ' classes · ' + Object.keys(C.tiers).length + ' tiers') + exportBar +
     '<div class="even"><div class="card"><table class="k-tbl"><thead><tr><th>Tier</th><th>Price</th><th>Classes</th><th>What it includes</th></tr></thead><tbody>' +
     TIERS.map(function (t) { return '<tr><td><b style="font-weight:600">' + E(t.name) + '</b></td><td>' + E(t.price) + '</td><td>' + E(t.count) + '</td><td class="k-hint">' + E(t.what) + '</td></tr>'; }).join('') +
     '</tbody></table><p class="k-hint" style="margin-top:8px">Each tier includes everything below it. Classes open one at a time, in order.' + (C.upgradeHook ? ' ' + E(C.upgradeHook) : '') + '</p></div></div>' +
@@ -76,7 +76,7 @@
   }
   var fmt = function (f) { return V && V.formats[f] ? V.formats[f].short : f; };
   var cnt = function (f) { return rows.filter(function (r) { return r.fmt === f; }).length; };
-  var eventsHtml = head('PortalLux Lounge', 'Events plan', 'No dates yet · one live a week at most') +
+  var eventsHtml = head('PortaLux Lounge', 'Events plan', 'No dates yet · one live a week at most') +
     '<div class="even one"><div class="card"><div class="k-kpis">' +
     ['camera', 'voice', 'recorded', 'async'].map(function (f) { return '<div class="k-kpi"><b>' + cnt(f) + '</b><span>' + E(fmt(f)) + '</span></div>'; }).join('') +
     '</div><p class="k-hint" style="margin-top:8px">The teaching is pre-recorded. Your weekly Lounge Live is 30 minutes, camera optional. On-camera events are rare and each one replaces that week\'s live. When you pick dates, add them under Classes &amp; sessions and on the Skool calendar.</p></div></div>' +
@@ -88,7 +88,7 @@
     '</tbody></table></div></div>';
 
   // ---------- Engagement posts ----------
-  var postsHtml = head('PortalLux Lounge', 'Engagement posts', 'Weekly rhythm and a prompt for every class') +
+  var postsHtml = head('PortaLux Lounge', 'Engagement posts', 'Weekly rhythm and a prompt for every class') +
     (G ? '<div class="even one"><div class="card"><h3 style="margin:0 0 8px">Weekly rhythm</h3><table class="k-tbl"><thead><tr><th>Day</th><th>Post</th><th>Category</th></tr></thead><tbody>' +
       (G.days || []).map(function (d) { return '<tr><td>' + E(d[0]) + '</td><td><b style="font-weight:600">' + E(d[1]) + '</b>' + (d[3] ? '<br><span class="k-hint">' + E(d[3]) + '</span>' : '') + '</td><td>' + E(d[2]) + '</td></tr>'; }).join('') +
       '</tbody></table></div></div>' +

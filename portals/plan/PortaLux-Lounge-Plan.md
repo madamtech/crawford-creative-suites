@@ -1,4 +1,4 @@
-# PortalLux Lounge: complete community plan
+# PortaLux Lounge: complete community plan
 
 Exported 2026-11-28 from the curriculum files (AI AuthoriTech > Skool Community). 25 classes across 3 tiers. Use this as a source document (for example in NotebookLM) to generate diagrams, mind maps or summaries.
 
@@ -7,7 +7,7 @@ Exported 2026-11-28 from the curriculum files (AI AuthoriTech > Skool Community)
 Skool Setup Map
 -
 AI AuthoriTech · Skool community · setup map · Nov 27, 2026
-# PortalLux Lounge
+# PortaLux Lounge
 How the community fits together once it's built: the three tiers as floors of one building, what each tier opens in the Skool Classroom, how Skool's tabs are set up, and how a member moves through it. The Lounge is laid back: nothing is required, and every class is open to the tier it belongs to.
 ## Classes per tier
 25 classes total. Each tier includes everything below it. The free Lobby is preparation only: members finish with a complete Portal Plan, and all building happens in the Suite. Classes open one at a time.
@@ -24,7 +24,7 @@ Free
 - A guided tool, worksheet and checklist for every class
 - Class Studio and Lobby Workbook
 - Monthly Open Lounge Q&A
-- PortalLux Week challenge (quarterly)
+- PortaLux Week challenge (quarterly)
 - Weekly Build Season sneak peeks
 - Wins Friday spotlight · a finished Portal Plan
 Floors 1 to 13
@@ -58,7 +58,7 @@ Suite 19 + Front Door bonus 6
 - Same-day answers
 Outside Skool: Build With Me (1:1). A done-with-you portal or website build through AI AuthoriTech, priced per project from your $125-an-hour service menu. Penthouse is the natural place to offer it.
 ## How it looks inside Skool
-PortalLux LoungeCommunityClassroomCalendarMembersLeaderboardsAbout
+PortaLux LoungeCommunityClassroomCalendarMembersLeaderboardsAbout
 Community (feed categories)
 - 👋 Welcome and Introductions
 - 🏆 Wins
@@ -82,7 +82,7 @@ Each lesson links to its page in the Class Studio and attaches its training doc.
 Calendar
 - One Lounge Live a week, 30 minutes, camera optional (drop-in help)
 - Once a month that Lounge Live is open to free members
-- On camera only for the Launch Party, Graduation Showcase and PortalLux Week Finale, each replacing that week’s live
+- On camera only for the Launch Party, Graduation Showcase and PortaLux Week Finale, each replacing that week’s live
 - Everything else is pre-recorded or a post
 Members and Leaderboards
 - Members join free in the Lobby
@@ -103,7 +103,7 @@ Skool sets who can open each course in the course's access settings (by tier, by
 3 · UpgradesWith a finished Portal Plan, moves up to the Suite, where the plan is built into a portal in the 13-week Build Season.
 4 · Builds weeklyOne module a week: lessons, Class Studio exercise, build challenge, optional quiz.
 5 · Top floorMoves up to the Penthouse for the website track and Hot Seats, or books Build With Me.
-## Names that stem from PortalLux Lounge
+## Names that stem from PortaLux Lounge
 Piece | Name | Why |
 Free tier | Lobby | Where everyone walks in |
 Builder tier | Suite | Your own space to build; ties to Crawford Creative Suites |
@@ -112,14 +112,14 @@ Core course | Build Season | 13 builds, one a week, then Graduation week |
 Bonus course | The Front Door | Building your interactive website |
 Weekly live | Lounge Live: Build-Along | Relaxed, build together |
 Monthly premium call | Penthouse Hot Seat | Your build fixed live |
-Challenge | PortalLux Week | A 5-day challenge to grow the Lobby |
-Hashtag | #PortalLuxLounge | Short, unique |
+Challenge | PortaLux Week | A 5-day challenge to grow the Lobby |
+Hashtag | #PortaLuxLounge | Short, unique |
 ## Description
 Short description (Skool card)
 Build the portal that runs your business, and make it beautiful. A laid-back lounge for crafters, 3D printers and small businesses to build branded portals, dashboards and automations with free AI tools. No tech background needed.
 About page
 You're great at making things. Running the business behind them is a different job: orders in your DMs, supplies you forgot to reorder, follow-ups you never sent, and the same tasks every day by hand.
-PortalLux Lounge is where you build the back office of your business: one branded portal that shows your orders, inventory, customers and finances at a glance, and a schedule that handles your daily and weekly tasks for you. Everything is built with free AI tools, in your own colors, and you own it.
+PortaLux Lounge is where you build the back office of your business: one branded portal that shows your orders, inventory, customers and finances at a glance, and a schedule that handles your daily and weekly tasks for you. Everything is built with free AI tools, in your own colors, and you own it.
 It's a lounge, not a lecture hall. Come in, build at your own pace, and nothing is required. Start free in the Lobby with six classes that get you ready: map your business, gather your essentials, check your connections, pull together your brand kit and finish your Portal Plan. Move up to the Suite, where your plan becomes your portal over the 13-week Build Season. The Penthouse adds the Front Door track for an interactive website and monthly Hot Seats.
 I'm Tanika Crawford. I run Madam Allure and Allure Fusions, and through AI AuthoriTech I build AI systems for businesses. I built a portal for each of my businesses, and everything I teach here is something I use every day.
 
@@ -340,8 +340,8 @@ Each tier includes everything below it. Classes open one at a time, in order.
 | Lounge Live (weekly) | Live, camera optional | 30 min | Suite | Weekly, one set day and time | Drop-in help for the class of the week. The teaching is pre-recorded, so this is questions and screen shares only. |
 | Open Lounge Q&A | Live, camera optional | 45 min | Lobby | Monthly: one Lounge Live a month is opened to free members | Not an extra live. That week’s Lounge Live is open to everyone, and ends with your Suite invitation. |
 | Build Season Graduation Showcase | Live on camera | 60 min | Suite | Every season, Graduation week (replaces that week’s Lounge Live) | Members present their portals. |
-| PortalLux Week: 5-Day Portal Challenge | Recorded ahead | 10 min | Lobby | Quarterly: 5 short recorded daily lessons | Day 1 map, Day 2 first portal, Day 3 brand card, Day 4 Today page, Day 5 showcase thread. Your main growth event, with no extra lives. |
-| PortalLux Week Finale | Live on camera | 30 min | Lobby | Quarterly, last day of the challenge (replaces that week’s Lounge Live) | Celebrate challenge builds and open founding spots. |
+| PortaLux Week: 5-Day Portal Challenge | Recorded ahead | 10 min | Lobby | Quarterly: 5 short recorded daily lessons | Day 1 map, Day 2 first portal, Day 3 brand card, Day 4 Today page, Day 5 showcase thread. Your main growth event, with no extra lives. |
+| PortaLux Week Finale | Live on camera | 30 min | Lobby | Quarterly, last day of the challenge (replaces that week’s Lounge Live) | Celebrate challenge builds and open founding spots. |
 | Penthouse Hot Seat Review | Recorded ahead | 30 min | Penthouse | Monthly, recorded | You record fixes for 3 or 4 Penthouse members’ builds, screen and voice. |
 | New Member Welcome Video | Recorded ahead | 5 min | Lobby | Recorded once, pinned | Tour of the Lounge and how to start. Update when tiers change. |
 | Wins Friday | Post, no live | 15 min | Lobby | Weekly post | Celebrate wins; spotlight one member portal. |

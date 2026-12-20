@@ -1,7 +1,7 @@
 {
  "portal": "ai-authoritech",
  "note": "EXAMPLE DATA for the published preview. EXAMPLE DATA. Fictional clients. The launch plan and content calendar are suggestions to edit. followIn = days from the refresh date.",
- "staleAfterHours": 26,
+ "staleAfterHours": 876000,
  "sections": {
   "clients": "example",
   "launch": "example",

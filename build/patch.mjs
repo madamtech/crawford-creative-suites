@@ -7,6 +7,8 @@ let src = readFileSync(new URL('../src/ccs-app.js', import.meta.url), 'utf8');
 const CONTACT_FIELDS = '(0,i.jsxs)(`div`,{className:`field-pair`,children:[(0,i.jsxs)(`label`,{children:[`Name`,(0,i.jsx)(`input`,{name:`Name`,type:`text`,autoComplete:`name`,required:!0})]}),(0,i.jsxs)(`label`,{children:[`Email`,(0,i.jsx)(`input`,{name:`Email`,type:`email`,autoComplete:`email`,required:!0})]})]}),(0,i.jsxs)(`label`,{children:[`Phone (optional)`,(0,i.jsx)(`input`,{name:`Phone`,type:`tel`,autoComplete:`tel`})]}),(0,i.jsx)(`input`,{name:`_hp`,className:`ccs-hp`,tabIndex:-1,autoComplete:`off`,"aria-hidden":`true`}),';
 
 const patches = [
+  // Dec 20: product photos load only as they scroll into view (faster on phones).
+  ['className:`product-card`,children:[(0,i.jsx)(`img`,{src:e.image,', 'className:`product-card`,children:[(0,i.jsx)(`img`,{loading:`lazy`,src:e.image,'],
   // Scene images now live in /img and are referenced relative to /suites/.
   ['src:`/main-lobby.png`', 'src:`../img/main-lobby.jpg`'],
   ['src:`/elevator.png`', 'src:`../img/elevator.jpg`'],
