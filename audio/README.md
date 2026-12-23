@@ -54,7 +54,7 @@ Tips: keep a short natural pause at the start and end, use the same voice and se
 
 | File name | What it is |
 |---|---|
-| `lobby-music.mp3` | Your Suno track. It loops softly in the lobby only and fades out when the visitor takes the elevator. An instrumental with a smooth loop works best; keep it under about 4 MB. |
+| `lobby-music.mp3` | Your Suno instrumental, Lobby Ambience (Dec 23). The site plays `lobby-music-soft.mp3`, a quieter copy of it. It loops softly in the lobby only and fades out when the visitor takes the elevator. An instrumental with a smooth loop works best; keep it under about 4 MB. |
 
 If you want different words, change them in your recording. To change the on-screen text too, tell Claude which lines changed.
 
